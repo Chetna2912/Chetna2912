@@ -15,7 +15,7 @@
 
 - 📫 How to reach me: **chetnanagar2912@gmail.com**
 
-- 📄 Know more about my experience: **https://drive.google.com/file/d/1jclB0s2hyAsHUDA_BYr1EOxnnbhpFMVl/view?usp=sharing**
+- 📄 Know more about my experience: **https://drive.google.com/file/d/11fezA8kNfzB0mAfiwbzF-imGWQEMOo9O/view?usp=sharing**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
