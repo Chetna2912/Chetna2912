@@ -10,7 +10,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://linkedin.com/in/chetna-nagar-011b73324)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chetnanagar2912@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-7F00FF?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-chetna2912s-projects.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7F00FF?style=for-the-badge&logo=vercel&logoColor=white)](https://chetnanagar-portfolio.vercel.app/)
 [![Resume](https://img.shields.io/badge/Resume-34A853?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/11fezA8kNfzB0mAfiwbzF-imGWQEMOo9O/view?usp=sharing)
 
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Chetna2912&label=Profile%20views&color=7F00FF&style=flat" />
