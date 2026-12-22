@@ -11,7 +11,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://linkedin.com/in/chetna-nagar-011b73324)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chetnanagar2912@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-7F00FF?style=for-the-badge&logo=vercel&logoColor=white)](https://chetnanagar-portfolio.vercel.app/)
-[![Resume](https://img.shields.io/badge/Resume-34A853?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/11fezA8kNfzB0mAfiwbzF-imGWQEMOo9O/view?usp=sharing)
+[![Resume](https://img.shields.io/badge/Resume-34A853?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1_tS08iDYs8WRQEKhecrsCrZLWCBwG0dS/view?usp=sharing)
 
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Chetna2912&label=Profile%20views&color=7F00FF&style=flat" />
 
@@ -33,17 +33,41 @@ I'm a software and AI/ML engineer and a Data Science undergraduate at **IIT Madr
 
 ## 🚀 Featured Projects
 
-### 🛡️ [AI Risk Sentinel](https://github.com/Chetna2912/AI-Risk-Manager)
+### 🤖 [AgentOps](https://github.com/Chetna2912/AgentOps) &nbsp;·&nbsp; [Live demo](https://agentops.up.railway.app)
 
-A merchant fraud and risk analytics platform that scores every transaction from 0 to 100.
+A platform to design, run, monitor and evaluate AI business workflows.
 
-- Combines logistic regression, Isolation Forest anomaly detection and transparent rules
-- Detects fraud spikes, and fraud rings that share devices, IPs or cards
-- Sends high-impact actions to a human for approval and keeps an audit log
+- Graph-based workflow editor with immutable published versions
+- Human approval gates for sensitive tools, bound to a SHA-256 hash of the payload, with execution that resumes from Postgres checkpoints
+- Celery workers with idempotency keys, an execution timeline with token counts, RBAC, secrets redaction and a 30+ case evaluation suite
 
-`Python` `FastAPI` `scikit-learn` `NetworkX` `React` `TypeScript` `Docker`
+`Python` `FastAPI` `Celery` `Next.js` `PostgreSQL (pgvector)` `Redis` `Docker`
 
-### 🩺 [HealthReport AI](https://github.com/Chetna2912/Healthcare-AI)
+### 🧠 [QueryMind](https://github.com/Chetna2912/QueryMind) &nbsp;·&nbsp; [Live demo](https://query-mind-pearl.vercel.app)
+
+A natural-language analytics agent that turns plain-English questions into SQL for PostgreSQL.
+
+- Discovers the schema through MCP tools and self-corrects failed queries, up to 3 retries
+- Layered query safety: read-only role, SELECT-only validation, row limit and statement timeout
+- Streams a live reasoning trace over SSE, with a 50-question benchmark and evaluation dashboard
+
+`Python` `FastAPI` `MCP` `React` `TypeScript` `Recharts` `PostgreSQL` `Docker`
+
+### 🛡️ [AI Risk Manager](https://github.com/Chetna2912/AI-Risk-Manager) &nbsp;·&nbsp; [Live demo](https://ai-risk-manager-1-i6zc.onrender.com/)
+
+A fraud detection and risk analytics platform that scores every transaction from 0 to 100.
+
+- Blends logistic regression, Isolation Forest and 10 transparent rules
+- Detects fraud-rate spikes (two-proportion z-test) and fraud rings via entity-graph analysis
+- Sends high-impact actions through a policy engine with human approval and an audit log
+
+`Python` `FastAPI` `scikit-learn` `pandas` `React` `TypeScript` `Recharts` `Docker` `pytest`
+
+<details open>
+<summary><b>More projects</b></summary>
+<br />
+
+#### 🩺 [HealthReport AI](https://github.com/Chetna2912/Healthcare-AI)
 
 A full-stack app that explains medical reports in plain language, with visible sources.
 
@@ -53,18 +77,16 @@ A full-stack app that explains medical reports in plain language, with visible s
 
 `Django REST` `React` `TypeScript` `Celery` `Redis` `PostgreSQL` `Docker`
 
-### 📊 [Readiness Intelligence Dashboard](https://github.com/Chetna2912/-Military-Readiness-Intelligence-Dashboard)
+#### 📊 [Readiness Intelligence Dashboard](https://github.com/Chetna2912/-Military-Readiness-Intelligence-Dashboard) &nbsp;·&nbsp; [Live demo](https://military-readiness-intelligence.onrender.com/)
 
 A dashboard for exploring operational readiness, built entirely on synthetic data.
 
 - Tracks equipment, maintenance, personnel, training and missions
 - Validates and imports CSV data, and flags units that fall below a threshold
 
-`FastAPI` `React` `TypeScript` `Recharts` `SQLite` `pytest` &nbsp;·&nbsp; [**Live demo**](https://military-readiness-intelligence.onrender.com/)
+`FastAPI` `React` `TypeScript` `Recharts` `SQLite` `pytest`
 
-<details>
-<summary><b>More projects</b></summary>
-<br />
+#### Other projects
 
 | Project | Built with | Live |
 | :--- | :--- | :---: |
